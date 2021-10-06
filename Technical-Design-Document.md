@@ -99,7 +99,9 @@ Selected Implementation mengunnakan Implementation 1 firebase karena cara terseb
 
 ## 4 Technical Design
 ### 4.1 Class Diagram
+![](https://drive.google.com/file/d/1k4HxXbICfjqDpI3eaadDhHk6YPPSa9dl/view?usp=sharing)
 ### 4.2 Activty Diagram
+![](https://drive.google.com/file/d/1t1TeUR_zT-6K-fDWm5uYUnPvFR6rY2Ex/view?usp=sharing)
 
 ## 5 Administrative Data
 ### 5.1 Firebase
