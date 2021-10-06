@@ -77,7 +77,7 @@ Player akan mendapatkan gold secara otomatis tanpa perlu tap koin setiap detik. 
 Game manager akan mengeksekusi fungsi auto-collect setiap detik. Dalam fungsi tersebut dapat berisi menghitung jumlah gold yang didapat lalu tambahkan ke property total gold pada game manager
 
 ### 3.3.2. Selected Implementation
-Selected Implementation mengunnakan Implementation 1 firebase karena cara tersebut yang tersedia sejauh ini.
+Selected Implementation mengunnakan Implementation 1 karena cara tersebut yang tersedia sejauh ini.
 
 ### 3.4. Save data local
 Load data dari storage local.
@@ -96,3 +96,6 @@ Dapatkan cloud storage-nya terlebih dahulu. Kemudian dapatkan datanya dalam bent
 
 ### 3.5.2. Selected Implementation
 Selected Implementation mengunnakan Implementation 1 firebase karena cara tersebut yang tersedia sejauh ini.
+
+## 4 Technical Design
+### 4.1 Class Diagram
