@@ -99,3 +99,9 @@ Selected Implementation mengunnakan Implementation 1 firebase karena cara terseb
 
 ## 4 Technical Design
 ### 4.1 Class Diagram
+### 4.2 Activty Diagram
+
+## 5 Administrative Data
+### 5.1 Firebase
+
+## 6 Other Note
