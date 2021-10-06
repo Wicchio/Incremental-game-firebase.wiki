@@ -25,7 +25,21 @@ Game ini bermuatan fitur sebagai berikut :
 
 ## 2 Technical Overview
 ### 2.1 Target System Requirement
-|
-| ---------- | ---------- |
-|
-|
+* Platform/OS : Android 4.1 API level 16
+* RAM : 512MB
+
+## 2.2 Tools Used
+|User|Tool|Use|
+| ---------- | --------- | --------- |
+|Prog|Unity|2018.3.3f1|
+|Prog|Java SDK|JDK & JRE 8|
+|Prog|Firebase|-|
+
+## 2.3 Engine & Middleware
+Game ini dibuat dengan menggunakan engine Unity 2D dan basis Database-nya mengunakan Firebase
+
+## 2.4 File Format
+|Type|Extension|Deskripsi|
+| ---------- | ---------- | -------------------- |
+|Asset|.png|asset gambar dalam game|
+|Code|.cv|code C# dalam game|
