@@ -99,9 +99,9 @@ Selected Implementation mengunnakan Implementation 1 firebase karena cara terseb
 
 ## 4 Technical Design
 ### 4.1 Class Diagram
-![](https://drive.google.com/file/d/1GvNcc2ZGSpDdR1bMv-MGwfIfw5A6_n1h/view?usp=sharing)
+![](https://github.com/Wicchio/Incremental-game-firebase/blob/main/Diagram%20kelas.jpg)
 ### 4.2 Activty Diagram
-![](https://github.com/Wicchio/Incremental-game-firebase/blob/main/Activity%20Diagram.png)
+![](https://github.com/Wicchio/Incremental-game-firebase/blob/main/Diagram%20aktivitas.jpg)
 
 ## 5 Administrative Data
 ### 5.1 Firebase
